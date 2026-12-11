@@ -68,7 +68,7 @@ while True:
         chart_choice = input("Enter your choice: ")
 
 
-        if chart_choice == "1":
+        if choice == "1":
             try:
                 df = pd.read_csv("most_visited_websites.csv")
             except FileNotFoundError:
